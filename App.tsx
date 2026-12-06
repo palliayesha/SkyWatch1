@@ -87,7 +87,9 @@ async function toggleFavorite() {
 setWeather(result);
 setForecastData(forecastResult);
     } catch (err: any) {
-      setError(err.message);
+      setError(
+  'Unable to connect. Please check your internet connection and try again.'
+);
     } finally {
       setLoading(false);
     }
@@ -249,7 +251,9 @@ setForecastData(forecastResult);
             setWeather(result);
             setForecastData(forecastResult);
           } catch (err: any) {
-            setError(err.message);
+            setError(
+  'Unable to connect. Please check your internet connection and try again.'
+);
           } finally {
             setLoading(false);
           }
