@@ -31,13 +31,13 @@ SkyWatch is a cross-platform weather application developed as part of the Code A
 
 ## 🌐 Live Website
 
-https://your-actual-skywatch-website.vercel.app
+[open SkyWatch website](https://your-actual-skywatch-website.vercel.app)
 
 ## 📱 Android Application
 
 The Android application is available as an APK build.
 
-https://expo.dev/artifacts/eas/B4u_8usS27xm7B48f5JG7TPQg8pWPrvdSyqOOyFZhQA.apk
+[Download SkyWatch APK](https://expo.dev/artifacts/eas/B4u_8usS27xm7B48f5JG7TPQg8pWPrvdSyqOOyFZhQA.apk)
 
 ## 🚀 Run Locally
 
